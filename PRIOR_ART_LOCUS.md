@@ -3,7 +3,7 @@
 **Publication Date:** 8 December 2025  
 **Conceived and Developed by:** Daniel Farias (https://www.linkedin.com/in/danielfv)  
 **Classification:** Technical Specification / Prior Art Disclosure  
-**Status:** Defensive Publication of Original Technology
+**Status:** Defensive Publication of Original Technology  
 **Project Context:** Khoras Locus is the core spatial indexing algorithm that can be incorporated into the Khoras Protocol or used standalone.
 
 ## 1. Technical Disclosure and Prior Art Scope
